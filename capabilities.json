@@ -1,0 +1,338 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "列",
+            "name": "columns",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "值",
+            "name": "values",
+            "kind": "Measure"
+        }
+    ],
+    "objects": {
+        "pagination": {
+            "displayName": "分页",
+            "properties": {
+                "enabled": {
+                    "displayName": "自动翻页",
+                    "type": { "bool": true }
+                },
+                "intervalMs": {
+                    "displayName": "翻页间隔(毫秒)",
+                    "type": { "numeric": true }
+                },
+                "loop": {
+                    "displayName": "循环播放",
+                    "type": { "bool": true }
+                },
+                "pauseOnHover": {
+                    "displayName": "悬停暂停",
+                    "type": { "bool": true }
+                },
+                "fontFamily": {
+                    "displayName": "字体",
+                    "type": {
+                        "formatting": { "fontFamily": true }
+                    }
+                },
+                "fontSize": {
+                    "displayName": "字号",
+                    "type": {
+                        "formatting": { "fontSize": true }
+                    }
+                }
+            }
+        },
+        "grid": {
+            "displayName": "网格",
+            "properties": {
+                "rowHeight": {
+                    "displayName": "行高",
+                    "type": { "integer": true }
+                },
+                "rowsPerPage": {
+                    "displayName": "每页行数",
+                    "type": { "integer": true }
+                },
+                "cellPadding": {
+                    "displayName": "单元格内边距",
+                    "type": { "integer": true }
+                },
+                "zebra": {
+                    "displayName": "斑马纹",
+                    "type": { "bool": true }
+                },
+                "zebraColor": {
+                    "displayName": "斑马纹颜色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "showHorizontalGridLines": {
+                    "displayName": "显示水平网格线",
+                    "type": { "bool": true }
+                },
+                "showVerticalGridLines": {
+                    "displayName": "显示垂直网格线",
+                    "type": { "bool": true }
+                },
+                "borderColor": {
+                    "displayName": "网格线颜色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "horizontalGridLineWidth": {
+                    "displayName": "水平网格线粗细",
+                    "type": { "integer": true }
+                },
+                "verticalGridLineWidth": {
+                    "displayName": "垂直网格线粗细",
+                    "type": { "integer": true }
+                }
+            }
+        },
+        "columns": {
+            "displayName": "列",
+            "properties": {
+                "fontFamily": {
+                    "displayName": "字体",
+                    "type": {
+                        "formatting": { "fontFamily": true }
+                    }
+                },
+                "fontSize": {
+                    "displayName": "字号",
+                    "type": {
+                        "formatting": { "fontSize": true }
+                    }
+                },
+                "fontColor": {
+                    "displayName": "文字颜色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "background": {
+                    "displayName": "背景色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "textAlign": {
+                    "displayName": "对齐方式",
+                    "type": {
+                        "formatting": { "alignment": true }
+                    }
+                },
+                "bold": {
+                    "displayName": "加粗",
+                    "type": { "bool": true }
+                },
+                "wordWrap": {
+                    "displayName": "自动换行",
+                    "type": { "bool": true }
+                }
+            }
+        },
+        "values": {
+            "displayName": "值",
+            "properties": {
+                "fontFamily": {
+                    "displayName": "字体",
+                    "type": {
+                        "formatting": { "fontFamily": true }
+                    }
+                },
+                "fontSize": {
+                    "displayName": "字号",
+                    "type": {
+                        "formatting": { "fontSize": true }
+                    }
+                },
+                "fontColor": {
+                    "displayName": "文字颜色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "background": {
+                    "displayName": "背景色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "textAlign": {
+                    "displayName": "对齐方式",
+                    "type": {
+                        "formatting": { "alignment": true }
+                    }
+                },
+                "bold": {
+                    "displayName": "加粗",
+                    "type": { "bool": true }
+                },
+                "wordWrap": {
+                    "displayName": "自动换行",
+                    "type": { "bool": true }
+                }
+            }
+        },
+        "header": {
+            "displayName": "表头",
+            "properties": {
+                "show": {
+                    "displayName": "显示表头",
+                    "type": { "bool": true }
+                },
+                "fontFamily": {
+                    "displayName": "字体",
+                    "type": {
+                        "formatting": { "fontFamily": true }
+                    }
+                },
+                "fontSize": {
+                    "displayName": "字号",
+                    "type": {
+                        "formatting": { "fontSize": true }
+                    }
+                },
+                "fontColor": {
+                    "displayName": "文字颜色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "background": {
+                    "displayName": "背景色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                },
+                "textAlign": {
+                    "displayName": "对齐方式",
+                    "type": {
+                        "formatting": { "alignment": true }
+                    }
+                },
+                "bold": {
+                    "displayName": "加粗",
+                    "type": { "bool": true }
+                }
+            }
+        },
+        "selection": {
+            "displayName": "选中",
+            "properties": {
+                "showSelectedRow": {
+                    "displayName": "高亮选中行",
+                    "type": { "bool": true }
+                },
+                "selectedColor": {
+                    "displayName": "选中背景色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    }
+                }
+            }
+        },
+        "cell": {
+            "displayName": "单元格元素",
+            "properties": {
+                "fontColor": {
+                    "displayName": "字体颜色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    },
+                    "rule": {
+                        "input": {
+                            "scope": {}
+                        },
+                        "output": {
+                            "property": "fontColor",
+                            "selector": ["row", "style"]
+                        }
+                    }
+                },
+                "background": {
+                    "displayName": "背景色",
+                    "type": {
+                        "fill": {
+                            "solid": { "color": true }
+                        }
+                    },
+                    "rule": {
+                        "input": {
+                            "scope": {}
+                        },
+                        "output": {
+                            "property": "background",
+                            "selector": ["row", "style"]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "dataViewMappings": [
+        {
+            "table": {
+                "rows": {
+                    "select": [
+                        { "for": { "in": "columns" } },
+                        { "for": { "in": "values" } }
+                    ],
+                    "row": {
+                        "objects": {
+                            "style": {
+                                "fontColor": {
+                                    "fill": {
+                                        "solid": {
+                                            "color": true
+                                        }
+                                    }
+                                },
+                                "background": {
+                                    "fill": {
+                                        "solid": {
+                                            "color": true
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    ],
+    "drilldown": {
+        "roles": ["columns"]
+    },
+    "supportsEmptyDataView": true,
+    "supportsLandingPage": true,
+    "supportsHighlight": true,
+    "privileges": []
+}
